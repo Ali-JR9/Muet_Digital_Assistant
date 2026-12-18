@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.git/
+.env
+venv/
+build/
+search_engine_backup
+node_modules/
